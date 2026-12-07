@@ -23,3 +23,9 @@ Arduino C++
 
 ## Project Status
 Completed
+
+## Project Demonstration
+
+Watch the project in action:
+
+[Watch Clap Controlled LED Video on Instagram](https://www.instagram.com/reel/Df5CR-YtdMi/?evlk=MTdxNW51MnptbDRtbg==)
